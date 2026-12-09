@@ -6,6 +6,9 @@ def extract_log_data(log_line):
     # (\d{4}-\d{2}-\d{2}) -> Capture Group 1: The Date
     # .*?                  -> Match anything in between
     # (\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}) -> Capture Group 2: The IP
+    # Group 1 matches the Date (YYYY-MM-DD)
+    # Group 2 matches the IP Address
+    pattern = r"(\d{4}-\d{2}-\d{2}).*?(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})"
     pattern = r"(\d{4}-\d{2}-\d{2}).*?(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})"
     
     match = re.search(pattern, log_line)
