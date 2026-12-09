@@ -1,6 +1,5 @@
 # exercise_6_log_extractor.py
 # Description: Uses Regular Expressions (regex) to extract the date and IP address from a raw log line.
-
 import re
 
 def extract_log_data(log_line):
